@@ -7,17 +7,19 @@ Stockholm, Sweden · [bullo.se](https://bullo.se) · [LinkedIn](https://linkedin
 
 ### Now
 
-Real-time control of batteries, wind and hydro for the Nordic grid. Fleet of coding agents that ships PRs across my repos, with [a contribution upstream](https://github.com/kunchenguid/firstmate/pull/8600) to firstmate. Homelab on Talos Kubernetes, all GitOps.
+- Real-time control of batteries, wind and hydro for the Nordic grid.
+- Fleet of coding agents that ships PRs across my repos, with [a contribution upstream](https://github.com/kunchenguid/firstmate/pull/8600) to firstmate.
+- Homelab on Talos Kubernetes, all GitOps.
 
 ### Machine Setup
 
-One command to reproduce the full environment, packages, dotfiles, secrets, and system settings on any host.
+Declarative configuration for all my machines. One command to reproduce the full environment: packages, dotfiles, secrets and system settings on any host.
 
 ```bash
 nix run .#build-switch
 ```
 
-**[dominikbullo/ai-setup](https://github.com/dominikbullo/ai-setup)** - Agents and skills for engineering used daily. Includes energy domain-specific knowledge.
+**[dominikbullo/ai-setup](https://github.com/dominikbullo/ai-setup):** Agents and skills for engineering used daily. Includes energy domain-specific knowledge.
 
 ```bash
 # Agents
