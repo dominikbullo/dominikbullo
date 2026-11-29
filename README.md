@@ -1,7 +1,7 @@
 # Dominik Bullo
 
-Software Engineer — Energy Infrastructure  
-Stockholm, Sweden · [bullo.sk](https://bullo.sk) · [LinkedIn](https://linkedin.com/in/bullodominik)
+Tech Lead, Architecture & Platforms  
+Stockholm, Sweden · [bullo.se](https://bullo.se) · [LinkedIn](https://linkedin.com/in/bullodominik)
 
 ---
 
@@ -13,12 +13,12 @@ Declarative configuration for all my machines. One command to reproduce the full
 nix run .#build-switch
 ```
 
-**[dominikbullo/ai](https://github.com/dominikbullo/ai)** — Agents and skills for engineering used daily. Includes energy domain-specific knowledge. 
+**[dominikbullo/ai-setup](https://github.com/dominikbullo/ai-setup)** — Agents and skills for engineering used daily. Includes energy domain-specific knowledge. 
 
 ```bash
 # Agents
-git clone https://github.com/dominikbullo/ai ~/ai && ~/ai/scripts/link-agents.sh
+git clone https://github.com/dominikbullo/ai-setup ~/ai-setup && ~/ai-setup/scripts/link-agents.sh
 
 # Skills
-npx skills@latest add dominikbullo/ai --global --all
+npx skills@latest add dominikbullo/ai-setup --global --all
 ```
